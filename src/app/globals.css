@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #603f0d;
+  --color-secondary: #cfa757;
+  --color-tercery: #cb913a;
+  --color-background: #f8f6ee;
+
+  --color-accent-gold: #edd7a0;
+  --color-beige-50: #fcfaf4;
+
+
+  --color-grey-100: #ffffff;
+  --color-grey-200: #f5f5f5;
+  --color-grey-300: #d9d9d9;
+  --color-grey-400: #bfbfbf;
+  --color-grey-500: #8c8c8c;
+  --color-grey-600: #595959;
+  --color-grey-700: #262626;
+  --color-grey-800: #141414;
+  --color-grey-900: #090805;
+
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol";
+  --font-secondary: Montserrat, ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial;
+
+  /* 📏 Font sizes */
+  --text-title1: 2rem;
+  --text-title2: 1.5rem; 
+  --text-body1: 1rem;  
+
+  --leading-relaxed: 1.75;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #0a0a0a;
+    --color-grey-900: #ededed;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-grey-900 font-sans;
+  }
+}

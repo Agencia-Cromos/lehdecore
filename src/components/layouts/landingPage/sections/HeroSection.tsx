@@ -7,7 +7,7 @@ import { HeroCopy } from "@/components/blocks/landingPage/heroSection/HeroCopy";
 
 export function HeroSection() {
   return (
-    <section className="relative isolate overflow-hidden bg-background">
+    <section id="hero" className="relative isolate overflow-hidden bg-background mt-15">
       <div
         className="absolute inset-x-0 top-0 bottom-[-2px] -z-10"
         style={{

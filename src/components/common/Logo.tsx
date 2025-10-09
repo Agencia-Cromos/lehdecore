@@ -5,9 +5,10 @@ interface LogoProps {
   withText?: boolean; // permite esconder o texto se quiser
   href?: string | null; // permite usar como link ou só como marca
   className?: string;
+  inverted?: boolean; // quando verdadeiro, textos ficam claros
 }
 
-export default function Logo({ withText = true, href = "/", className = "" }: LogoProps) {
+export default function Logo({ withText = true, href = "/", className = "", inverted = false }: LogoProps) {
   const content = (
     <div className={["inline-flex items-center gap-2 md:gap-3", className].join(" ")}> 
       <div className="flex items-center justify-center bg-primary p-1.5 md:p-2.5 rounded-full">
@@ -21,7 +22,12 @@ export default function Logo({ withText = true, href = "/", className = "" }: Lo
         />
       </div>
       {withText && (
-        <h2 className="font-secondary text-title2 md:text-title1 leading-none tracking-tight text-grey-900">
+        <h2
+          className={[
+            "font-secondary text-title2 md:text-title1 leading-none tracking-tight",
+            inverted ? "text-white" : "text-grey-900",
+          ].join(" ")}
+        >
           LehDecore
         </h2>
       )}

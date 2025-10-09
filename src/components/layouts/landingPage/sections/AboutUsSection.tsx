@@ -1,10 +1,9 @@
-import { ApproachCard } from "@/components/blocks/landingPage/aboutUsSection/approachCard";
+
 import { MissionCard } from "@/components/blocks/landingPage/aboutUsSection/MissionCard";
 import { TitleAboutsUs } from "@/components/blocks/landingPage/aboutUsSection/TitleAboutsUs";
 import { ContainerMain } from "@/components/common/containers/ContainerMain";
-import Image from "next/image";
-import photo from  "@/assets/aboutUs_photo.jpeg"
 import { PhotoCard } from "@/components/blocks/landingPage/aboutUsSection/PhotoCard";
+import { ApproachCard } from "@/components/blocks/landingPage/aboutUsSection/ApproachCard";
 
 // components/AboutUs.tsx
 export function AboutUsSection() {

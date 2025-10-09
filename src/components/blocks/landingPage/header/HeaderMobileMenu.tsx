@@ -1,4 +1,5 @@
-import Logo from "../../common/Logo";
+
+import Logo from "@/components/common/Logo";
 import { HeaderNavigation } from "./HeaderNavigation";
 
 type NavItem = { label: string; href: string };
